@@ -313,7 +313,7 @@ Kelompok 6, mata kuliah Open Source, Program Studi Sistem Informasi.
 | Wandi Saputra | [@catcat-xox](https://github.com/catcat-xox) | Koordinator proyek, inisiasi proyek dan struktur Laravel |
 | Putra Aji Pratama | [@MauMakan348](https://github.com/MauMakan348) | Backend dan fondasi |
 | Muhammad Arsyad Roihan Maulaya | [@not-ever19](https://github.com/not-ever19) | Frontend dan pelaporan |
-| Kristanto Cahyo Nugroho | [@kristantocahyo](https://github.com/kristantocahyo) | Moderasi dan pengembalian, dokumentasi |
+| Kristanto Cahyo Nugroho | [@kristantocahyo](https://github.com/kristantocahyo) | Verifikasi dan pengembalian, dokumentasi |
 
 ## Lisensi
 
