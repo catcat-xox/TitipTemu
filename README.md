@@ -51,13 +51,11 @@ Klik card status tetap berada di dalam jenis laporan aktif. Daftar “Sudah” m
 
 Berikut beberapa tangkapan layar aplikasi TitipTemu.
 
-<!--
 ![Beranda](docs/screenshots/beranda.png)
 ![Daftar Barang Hilang](docs/screenshots/barang-hilang.png)
-![Formulir Laporan](docs/screenshots/form-laporan.png)
-![Dashboard Admin](docs/screenshots/dashboard-admin.png)
+![Formulir Laporan](docs/screenshots/form_laporan.png)
+![Dashboard Admin](docs/screenshots/admin_beranda.png)
 Tanda komentar ini akan dibuka setelah berkas gambar ditambahkan ke docs/screenshots/.
--->
 
 ## Teknologi
 
